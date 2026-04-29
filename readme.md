@@ -18,7 +18,7 @@ jumps entirely, making it suitable for compliance and audit scenarios.
 - **Auto-escalation** – Dynamically falls back to full-body parsing when it detects dynamic dispatch or factory patterns.
 - **Conservative mode** – Close the semantic safety net; trace only through provable call-graph edges.
 
-📊 **Output:** An interactive Mermaid sequence diagram showing the traced chain,
+📊 **Output:** Text showing the traced chain,
 each step anchored to its exact source location, plus a natural-language summary
 explaining *why* the connection exists.
 
